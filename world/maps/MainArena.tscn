@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://world/maps/MainArena.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://entities/player/Player.tscn" id="2_player"]
+[ext_resource type="PackedScene" path="res://entities/monsters/BasicMonster.tscn" id="3_monster"]
+[ext_resource type="PackedScene" path="res://ui/hud/HUD.tscn" id="4_hud"]
+
+[node name="MainArena" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(200, 200)
+
+[node name="Monster" parent="." instance=ExtResource("3_monster")]
+position = Vector2(420, 240)
+
+[node name="HUD" parent="." instance=ExtResource("4_hud")]

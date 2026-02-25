@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ResistProfileDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/definitions/ResistProfileDefinition.gd" id="1_res"]
+
+[resource]
+script = ExtResource("1_res")
+id = &"player_default"
+physical_resistance = 0.05
+fire_resistance = 0.0
+cold_resistance = 0.0
+lightning_resistance = 0.0
+chaos_resistance = -0.1
