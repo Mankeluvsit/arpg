@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="LootTableDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/definitions/LootTableDefinition.gd" id="1_loot"]
+
+[resource]
+script = ExtResource("1_loot")
+id = &"default_monster"
+base_item_ids = [&"rusty_sword"]
+magic_chance = 0.2
+rare_chance = 0.04

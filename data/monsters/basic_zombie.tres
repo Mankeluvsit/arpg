@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MonsterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/definitions/MonsterDefinition.gd" id="1_monster"]
+
+[resource]
+script = ExtResource("1_monster")
+id = &"basic_zombie"
+display_name = "Shambling Zombie"
+base_life = 60.0
+base_damage = 7.0
+move_speed = 110.0
+resist_profile_id = &"zombie_default"
+loot_table_id = &"default_monster"
+skill_ids = [&"basic_attack", &"heavy_strike"]

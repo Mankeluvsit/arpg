@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://ui/hud/HudController.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+health_bar_path = NodePath("Margin/HealthBar")
+mana_bar_path = NodePath("Margin/ManaBar")
+
+[node name="Margin" type="MarginContainer" parent="."]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 260.0
+offset_bottom = 100.0
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+
+[node name="HealthBar" type="ProgressBar" parent="Margin/VBox"]
+max_value = 1.0
+value = 1.0
+
+[node name="ManaBar" type="ProgressBar" parent="Margin/VBox"]
+max_value = 1.0
+value = 1.0
